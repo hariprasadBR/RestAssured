@@ -1,0 +1,15 @@
+{
+	"createRepository": {
+		"name": "RestApiDemo12345611122",
+		"description": "This is Rest Api Desc",
+		"homepage": "https://github.com",
+		"has_issues": true,
+		"has_projects": true,
+		"has_wiki": true
+	},
+	"updateRepository": {
+		"name": "RestApiDemo8511223",
+		"homepage": "https://github.com",
+		"description": "This is Updated Rest Api description"
+	}
+}
